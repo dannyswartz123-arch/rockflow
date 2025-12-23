@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(180deg, #0b0f1a, #11162a);
+  color: white;
+}
+
+.app {
+  padding: 20px;
+  max-width: 400px;
+  margin: auto;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.logo-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00c897, #007cff);
+}
+
+.card {
+  background: #151b33;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  border: none;
+  background: #00c897;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.up { color: #00ff99; }
+.down { color: #ff5c5c; }

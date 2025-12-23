@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RockFlow</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <div class="logo-circle"></div>
+    <h1>RockFlow</h1>
+  </header>
+
+  <div class="card">
+    <p>Portfolio Value</p>
+    <h2 id="balance">$100.00</h2>
+    <span id="change" class="up">+0.00%</span>
+  </div>
+
+  <button onclick="updateValue()">Update Value</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
